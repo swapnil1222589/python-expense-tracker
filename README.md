@@ -4,7 +4,7 @@
 
 The **Python Expense Tracker** is a simple CLI application that helps users maintain a basic personal expense log using a CSV file for local data storage.
 
-It is designed as a beginner-friendly Python project demonstrating file handling, CSV operations, functions, user input, loops, and date/time handling.
+It is designed as a beginner-friendly Python project demonstrating file handling, CSV operations, functions, user input, loops, and date/time handling. 
 
 ## ✨ Features
 
