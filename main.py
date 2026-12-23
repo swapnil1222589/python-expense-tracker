@@ -37,7 +37,7 @@ def total_expense():
         reader=csv.reader(f)
         for row in reader:
             total+=float(row[0])
-
+ 
     print("Total expense:",total)
 
 while True:
