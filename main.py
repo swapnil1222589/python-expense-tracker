@@ -26,7 +26,7 @@ def view_expenses():
         for row in reader:
             print("Amount:",row[0],"Category:",row[1],"Note:",row[2],"Date:",row[3])
 
-def total_expense():
+def total_expense(): 
     total=0
 
     if not os.path.exists(FILE):
