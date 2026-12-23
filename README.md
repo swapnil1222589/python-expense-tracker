@@ -1,6 +1,6 @@
 # 💰 Python Expense Tracker
 
-> A lightweight command-line expense tracker built with Python for recording, reviewing, and calculating daily spending. 
+> A lightweight command-line expense tracker built with Python for recording, reviewing, and calculating daily spending.  
 
 The **Python Expense Tracker** is a simple CLI application that helps users maintain a basic personal expense log using a CSV file for local data storage.
 
