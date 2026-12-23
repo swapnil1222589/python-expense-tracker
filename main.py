@@ -22,7 +22,7 @@ def view_expenses():
         return
 
     with open(FILE,"r") as f:
-        reader=csv.reader(f)
+        reader=csv.reader(f) 
         for row in reader:
             print("Amount:",row[0],"Category:",row[1],"Note:",row[2],"Date:",row[3])
 
