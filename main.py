@@ -48,7 +48,7 @@ while True:
     print("4 Exit") 
 
     ch=input("Enter choice: ")
-
+ 
     if ch=="1":
         add_expense()
 
