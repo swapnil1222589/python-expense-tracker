@@ -45,7 +45,7 @@ while True:
     print("\n1 Add Expense")
     print("2 View Expenses")
     print("3 Total Expense")
-    print("4 Exit")
+    print("4 Exit") 
 
     ch=input("Enter choice: ")
 
