@@ -30,7 +30,7 @@ def total_expense():
     total=0
 
     if not os.path.exists(FILE):
-        print("No data")
+        print("No data") 
         return
 
     with open(FILE,"r") as f:
