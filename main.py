@@ -20,7 +20,7 @@ def view_expenses():
     if not os.path.exists(FILE):
         print("No expenses found")
         return
-
+ 
     with open(FILE,"r") as f:
         reader=csv.reader(f) 
         for row in reader:
