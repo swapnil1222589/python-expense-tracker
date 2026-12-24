@@ -14,7 +14,7 @@ It is designed as a beginner-friendly Python project demonstrating file handling
 * 💾 **CSV Storage** — Persist expense records locally in `expenses.csv`.
 * 📅 **Automatic Date** — Use the current date when a new expense is added.
 * 🖥️ **CLI Interface** — Interact with the application directly from the terminal.
-* 🔄 **Menu-Based Navigation** — Continue adding, viewing, and calculating expenses until exit.
+* 🔄 **Menu-Based Navigation** — Continue adding, viewing, and calculating expenses until exit. 
 
 ## 🖥️ Application Menu
  
