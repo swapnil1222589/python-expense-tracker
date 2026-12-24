@@ -31,7 +31,7 @@ def total_expense():
 
     if not os.path.exists(FILE):
         print("No data") 
-        return
+        return 
 
     with open(FILE,"r") as f:
         reader=csv.reader(f)
