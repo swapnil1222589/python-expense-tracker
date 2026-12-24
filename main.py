@@ -5,7 +5,7 @@ from datetime import datetime
 FILE="expenses.csv"
 
 def add_expense():
-    amount=input("Enter amount: ")  
+    amount=input("Enter amount: ")   
     category=input("Enter category (food/travel/etc): ") 
     note=input("Enter note: ")
     date=str(datetime.now().date())  
