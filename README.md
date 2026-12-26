@@ -16,7 +16,7 @@ It is designed as a beginner-friendly Python project demonstrating file handling
 * 🖥️ **CLI Interface** — Interact with the application directly from the terminal. 
 * 🔄 **Menu-Based Navigation** — Continue adding, viewing, and calculating expenses until exit. 
 
-## 🖥️ Application Menus
+## 🖥️ Application Menus 
   
 When the application starts:
 
