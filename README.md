@@ -6,7 +6,7 @@ The **Python Expense Tracker** is a simple CLI application that helps users main
 
 It is designed as a beginner-friendly Python project demonstrating file handling, CSV operations, functions, user input, loops, and date/time handling. 
  
-## ✨ Features
+## ✨ Features 
 
 * ➕ **Add Expense** — Record an amount, category, note, and date. 
 * 📋 **View Expense History** — Display previously recorded expenses.
