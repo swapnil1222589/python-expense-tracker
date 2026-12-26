@@ -52,7 +52,7 @@ Note: Dinner
 Date: 2026-09-30
 ```
 
-### 2. View Expenses
+### 2. View Expenses 
 
 The application reads `expenses.csv` and displays each saved expense with its:
 
