@@ -25,7 +25,7 @@ When the application starts:
 2 View Expenses
 3 Total Expense
 4 Exit
-```
+````
 
 Choose an option by entering the corresponding number.
 
