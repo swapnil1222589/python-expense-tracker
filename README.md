@@ -17,7 +17,7 @@ It is designed as a beginner-friendly Python project demonstrating file handling
 * 🔄 **Menu-Based Navigation** — Continue adding, viewing, and calculating expenses until exit. 
 
 ## 🖥️ Application Menus
- 
+  
 When the application starts:
 
 ```text
