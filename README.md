@@ -8,7 +8,7 @@ It is designed as a beginner-friendly Python project demonstrating file handling
  
 ## ✨ Features
 
-* ➕ **Add Expense** — Record an amount, category, note, and date.
+* ➕ **Add Expense** — Record an amount, category, note, and date. 
 * 📋 **View Expense History** — Display previously recorded expenses.
 * 🧮 **Calculate Total Spending** — Calculate the total amount stored in the expense file. 
 * 💾 **CSV Storage** — Persist expense records locally in `expenses.csv`.
