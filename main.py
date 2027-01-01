@@ -12,7 +12,7 @@ def add_expense():
  
     with open(FILE,"a",newline="") as f: 
         writer=csv.writer(f)
-        writer.writerow([amount,category,note,date])
+        writer.writerow([amount,category,note,date]) 
 
     print("Expense added")
 
