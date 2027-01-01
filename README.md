@@ -19,7 +19,7 @@ It is designed as a beginner-friendly Python project demonstrating file handling
 ## 🖥️ Application Menus 
    
 When the application starts:
-
+ 
 ```text
 1 Add Expense
 2 View Expenses
