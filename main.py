@@ -9,7 +9,7 @@ def add_expense():
     category=input("Enter category (food/travel/etc): ") 
     note=input("Enter note: ")
     date=str(datetime.now().date())  
-
+ 
     with open(FILE,"a",newline="") as f: 
         writer=csv.writer(f)
         writer.writerow([amount,category,note,date])
